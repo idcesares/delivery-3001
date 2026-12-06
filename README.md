@@ -2,7 +2,7 @@
 
 [![Robô de testes](https://github.com/idcesares/delivery-3001/actions/workflows/testes.yml/badge.svg)](https://github.com/idcesares/delivery-3001/actions/workflows/testes.yml)
 
-O app de delivery da turma **3001** de Engenharia de Software (TMS0092 · Estácio · 2026.2).
+Uma simulação de operação de um app de delivery feita pela turma **3001** de Engenharia de Software (TMS0092 · Estácio · 2026.2).
 
 Ele nasceu no chat da Aula 6, quando a turma levantou os requisitos de um app de comida. Desde a Aula 7 ele está **em produção**: o cupom PRIMEIRA10 foi lançado, os clientes começaram a usar e os chamados começaram a chegar.
 
@@ -12,7 +12,7 @@ Aqui a turma faz o que um time de software faz depois da entrega: recebe chamado
 
 ### Comece por aqui
 
-Não precisa instalar nada nem saber programar. Para acompanhar a aula, basta olhar três coisas:
+Não precisa instalar nada nem saber programar. Para acompanhar a aula, veja estes quatro pontos:
 
 1. **[Casos de uso](docs/casos-de-uso.md):** quem faz o quê no app, com o diagrama e o UC-03 Aplicar cupom detalhado.
 2. **[Casos de teste](docs/casos-de-teste.md):** os testes da turma. A primeira tabela é a que o robô executa sozinho.
